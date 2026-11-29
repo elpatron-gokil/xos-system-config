@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.transsion.xos.systemconfig'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.transsion.xos.systemconfig"
+        minSdk 26
+        targetSdk 34
+        versionCode 15001
+        versionName "15.0.1.185"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+repositories {
+    google()
+    mavenCentral()
+    maven { url 'https://xposed.info' }
+}
+
+dependencies {
+    compileOnly 'de.robv.android.xposed:api:82'
+}
