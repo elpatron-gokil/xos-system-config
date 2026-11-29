@@ -1,8 +1,8 @@
 plugins {
-    id "com.android.application"
+    id 'com.android.application'
 }
 android {
-    namespace "com.transsion.xos.systemconfig"
+    namespace 'com.transsion.xos.systemconfig'
     compileSdk 34
     defaultConfig {
         applicationId "com.transsion.xos.systemconfig"
@@ -15,8 +15,8 @@ android {
 repositories {
     google()
     mavenCentral()
-    maven { url "https://xposed.info" }
+    maven { url 'https://api.xposed.info/' }
 }
 dependencies {
-    compileOnly "de.robv.android.xposed:api:82"
+    compileOnly 'de.robv.android.xposed:api:82'
 }
