@@ -9,11 +9,8 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-      - name: Install Gradle & Build APK
-        run: |
-          wget -q https://gradle.org
-          unzip -q gradle-8.5-bin.zip
-          ./gradle-8.5/bin/gradle assembleDebug --no-daemon --stacktrace
+      - name: Build Debug APK
+        run: gradle assembleDebug --no-daemon --stacktrace
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
